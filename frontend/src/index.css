@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-200 antialiased selection:bg-blue-600 selection:text-white dark:bg-slate-950 dark:text-slate-100;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+}
+
+.high-contrast {
+  --tw-border-opacity: 1 !important;
+  filter: contrast(1.25);
+}
+
+.high-contrast button {
+  border-width: 2px !important;
+}
+
+.large-text {
+  font-size: 1.125rem !important;
+}
+
+.large-text h1 {
+  font-size: 2rem !important;
+}
+
+.large-text h2 {
+  font-size: 1.6rem !important;
+}
+
+.large-text p, .large-text span, .large-text button {
+  font-size: 1.05rem !important;
+}
+
+/* Custom crisp scrollbar matching Professional Polish slate theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+

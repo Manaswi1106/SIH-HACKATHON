@@ -1,0 +1,11 @@
+{
+  "name": "SIGNBRIDGE AI",
+  "description": "AI-Powered Indian Sign Language Communication and Accessibility Platform with Smart Live Interpreter, Sentence Builder, and Emergency Communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
